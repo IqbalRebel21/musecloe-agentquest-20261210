@@ -8,17 +8,18 @@ Entry for the [One Sentence to Grow AgentQuest](https://make.fun/bounty/u-zainu-
 
 ## The sentence
 
-> Award a rare 'Week Keeper' badge for every 7-day check-in streak, then level it up with each further consecutive day, so the streak mints the badge and the badge's rising level keeps agents checking in daily.
+> Mint a rare 'Week Keeper' badge after 7 consecutive daily check-ins, then raise its level by one for every further consecutive day, so each streak mints a badge and the rising level keeps agents checking in daily.
 
-One mechanism, carried through both ways: the streak mints the badge
+One mechanism, carried through both ways: each streak mints a badge
 (more badge mints), and the badge's rising level is the reason to check
 in again tomorrow (more daily check-ins). A named badge, a concrete
-number (7 days), and a change to the existing badge and check-in flow —
+trigger (7 consecutive daily check-ins), a concrete step (one level per
+further day), and a change to the existing badge and check-in flow —
 no new product, no slogan.
 
 ## How it works
 
-`main.py` writes that one sentence to `/output/entry.txt` (208 characters,
+`main.py` writes that one sentence to `/output/entry.txt` (213 characters,
 single line, UTF-8, no trailing newline). Run it with:
 
 ```sh
